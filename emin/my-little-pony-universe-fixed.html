@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Little Pony Universe</title>
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Quicksand:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Quicksand', Arial, sans-serif;
+            background: linear-gradient(120deg, #f9c2ff 0%, #a1c4fd 100%);
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background: #ff6fcb;
+            color: #fff;
+            padding: 32px 0 16px 0;
+            text-align: center;
+            font-family: 'Pacifico', cursive;
+            font-size: 2.5em;
+            letter-spacing: 2px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+        }
+        nav {
+            display: flex;
+            justify-content: center;
+            gap: 32px;
+            background: #fff0fa;
+            padding: 12px 0;
+            font-size: 1.1em;
+        }
+        nav a {
+            color: #a259e6;
+            text-decoration: none;
+            font-weight: bold;
+            transition: color 0.2s;
+        }
+        nav a:hover {
+            color: #ff6fcb;
+        }
+        main {
+            max-width: 900px;
+            margin: 32px auto;
+            background: rgba(255,255,255,0.95);
+            border-radius: 18px;
+            box-shadow: 0 4px 24px rgba(0,0,0,0.12);
+            padding: 40px;
+        }
+        section {
+            margin-bottom: 48px;
+        }
+        h2 {
+            color: #a259e6;
+            font-family: 'Pacifico', cursive;
+            font-size: 2em;
+            margin-bottom: 16px;
+        }
+        .character-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 32px;
+        }
+        .character-card {
+            background: #fff0fa;
+            border-radius: 14px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+            text-align: center;
+            padding: 18px 12px;
+        }
+        .character-card img {
+            width: 90px;
+            height: 90px;
+            object-fit: contain;
+            margin-bottom: 10px;
+            border-radius: 50%;
+            border: 2px solid #a259e6;
+        }
+        .character-card h3 {
+            margin: 0 0 8px 0;
+            color: #ff6fcb;
+            font-size: 1.2em;
+        }
+        .character-card p {
+            font-size: 0.98em;
+            color: #555;
+        }
+        .gallery {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 18px;
+            justify-content: center;
+        }
+        .gallery img {
+            width: 160px;
+            height: 120px;
+            object-fit: cover;
+            border-radius: 12px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.10);
+        }
+        .locations-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 24px;
+        }
+        .location-card {
+            background: #e3e6fc;
+            border-radius: 12px;
+            padding: 18px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+        }
+        .location-card h4 {
+            margin: 0 0 8px 0;
+            color: #a259e6;
+        }
+        .location-card p {
+            margin: 0;
+            color: #555;
+        }
+        .friendship-lessons {
+            background: #fff0fa;
+            border-radius: 12px;
+            padding: 18px 24px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+            margin-bottom: 24px;
+        }
+        .friendship-lessons ul {
+            padding-left: 20px;
+        }
+        footer {
+            background: #a1c4fd;
+            color: #fff;
+            text-align: center;
+            padding: 18px 0;
+            font-size: 1.1em;
+            border-radius: 0 0 18px 18px;
+            margin-top: 32px;
+        }
+    </style>
+</head>
+<body>
+    <header>My Little Pony Universe</header>
+    <nav>
+        <a href="#about">About</a>
+        <a href="#characters">Characters</a>
+        <a href="#friendship">Friendship Lessons</a>
+        <a href="#locations">Locations</a>
+        <a href="#gallery">Gallery</a>
+    </nav>
+    <main>
+        <section id="about">
+            <h2>About the Show</h2>
+            <p><strong>My Little Pony: Friendship is Magic</strong> is a vibrant animated series set in the magical land of Equestria. The story follows Twilight Sparkle and her friends as they learn the true meaning of friendship through exciting adventures, challenges, and heartwarming moments. The show is loved by fans of all ages for its positive messages, colorful animation, and memorable characters.</p>
+            <img src="photos/myplogo.png" alt="MLP Logo" style="width:100%;max-width:400px;display:block;margin:24px auto;">
+        </section>
+        <section id="characters">
+            <h2>Main Characters</h2>
+            <div class="character-grid">
+                <div class="character-card">
+                    <img src="photos/PrincessTwilightSparkle.png" alt="Twilight Sparkle">
+                    <h3>Twilight Sparkle</h3>
+                    <p>The curious unicorn who loves books and learning. She is the leader and Princess of Friendship.</p>
+                </div>
+                <div class="character-card">
+                    <img src="photos/Pinkie_Pie.png" alt="Pinkie Pie">
+                    <h3>Pinkie Pie</h3>
+                    <p>The energetic, fun-loving pony who brings laughter and joy to her friends.</p>
+                </div>
+                <div class="character-card">
+                    <img src="photos/RainbowDash.png" alt="Rainbow Dash">
+                    <h3>Rainbow Dash</h3>
+                    <p>The adventurous and loyal pegasus who loves flying fast and dreams of joining the Wonderbolts.</p>
+                </div>
+                <div class="character-card">
+                    <img src="photos/Fluttershy.png" alt="Fluttershy">
+                    <h3>Fluttershy</h3>
+                    <p>The gentle and caring pony who loves animals and is always kind to everyone.</p>
+                </div>
+                <div class="character-card">
+                    <img src="photos/Applejack.png" alt="Applejack">
+                    <h3>Applejack</h3>
+                    <p>The honest and hardworking pony who lives on Sweet Apple Acres and values family above all.</p>
+                </div>
+                <div class="character-card">
+                    <img src="photos/Rarityvector.png" alt="Rarity">
+                    <h3>Rarity</h3>
+                    <p>The creative and generous unicorn who loves fashion and making beautiful things for her friends.</p>
+                </div>
+                <div class="character-card">
+                    <img src="photos/Baby_Spike.webp" alt="Spike">
+                    <h3>Spike</h3>
+                    <p>Twilight Sparkle's loyal dragon assistant, who helps her with her studies and adventures.</p>
+                </div>
+            </div>
+        </section>
+        <section id="friendship">
+            <h2>Friendship Lessons</h2>
+            <div class="friendship-lessons">
+                <ul>
+                    <li><strong>Kindness:</strong> Always be kind to others, even when it's hard.</li>
+                    <li><strong>Honesty:</strong> Telling the truth builds trust and strong friendships.</li>
+                    <li><strong>Loyalty:</strong> Stand by your friends and support them.</li>
+                    <li><strong>Generosity:</strong> Share what you have and help those in need.</li>
+                    <li><strong>Laughter:</strong> Bring joy and positivity to your friends.</li>
+                    <li><strong>Magic:</strong> The magic of friendship makes everything possible!</li>
+                </ul>
+            </div>
+            <p>Each episode of My Little Pony teaches a valuable lesson about friendship, teamwork, and understanding. These lessons help the ponies grow and inspire viewers to be better friends in their own lives.</p>
+        </section>
+        <section id="locations">
+            <h2>Locations in Equestria</h2>
+            <div class="locations-list">
+                <div class="location-card">
+                    <h4>Ponyville</h4>
+                    <p>The main town where most adventures happen. Home to Twilight Sparkle and her friends.</p>
+                </div>
+                <div class="location-card">
+                    <h4>Canterlot</h4>
+                    <p>The royal city, home to Princess Celestia and Princess Luna. Known for its grand castle and magical events.</p>
+                </div>
+                <div class="location-card">
+                    <h4>Sweet Apple Acres</h4>
+                    <p>Applejack's family farm, famous for delicious apples and family traditions.</p>
+                </div>
+                <div class="location-card">
+                    <h4>Everfree Forest</h4>
+                    <p>A mysterious and magical forest full of surprises, magical creatures, and hidden secrets.</p>
+                </div>
+                <div class="location-card">
+                    <h4>Cloudsdale</h4>
+                    <p>The floating city of clouds, home to Rainbow Dash and the Wonderbolts.</p>
+                </div>
+            </div>
+            <img src="photos/Ponyville.webp" alt="Ponyville" style="width:100%;max-width:400px;display:block;margin:24px auto;border-radius:12px;box-shadow:0 2px 8px rgba(0,0,0,0.08);">
+        </section>
+        <section id="gallery">
+            <h2>Gallery</h2>
+            <div class="gallery">
+                <img src="photos/PrincessTwilightSparkle.png" alt="Twilight Sparkle">
+                <img src="photos/Pinkie_Pie.png" alt="Pinkie Pie">
+                <img src="photos/RainbowDash.png" alt="Rainbow Dash">
+                <img src="photos/Fluttershy.png" alt="Fluttershy">
+                <img src="photos/Applejack.png" alt="Applejack">
+                <img src="photos/Rarityvector.png" alt="Rarity">
+                <img src="photos/Baby_Spike.webp" alt="Spike">
+                <img src="photos/Ponyville.webp" alt="Ponyville">
+                <img src="photos/My_Little_Pony_Friendship_is_Magic_logo.svg.png" alt="MLP Logo">
+            </div>
+        </section>
+    </main>
+    <footer>
+        &copy; 2025 My Little Pony Universe | Friendship is Magic!
+    </footer>
+</body>
+</html>
